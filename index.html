@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Undangan Pernikahan Digital Virqotin & Imam — Ahad, 10 Januari 2027." />
+  <title>The Wedding of Virqotin &amp; Imam</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sage: { light: '#B6C4BC', DEFAULT: '#7C9486', dark: '#5A7264', deep: '#415349', soft: '#EEF2EF' },
+            cream: { DEFAULT: '#F9F8F4', warm: '#F2EFE8' }
+          },
+          fontFamily: {
+            serif: ['Cormorant Garamond', 'serif'],
+            script: ['Great Vibes', 'cursive'],
+            sans: ['Poppins', 'sans-serif'],
+            arabic: ['Amiri', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body { background: #F9F8F4; color: #415349; }
+    body.locked { overflow: hidden; height: 100vh; }
+    .arch { border-radius: 9999px 9999px 1.5rem 1.5rem; }
+    .pattern { background-image: radial-gradient(rgba(124,148,134,.08) 1px, transparent 1px); background-size: 24px 24px; }
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .8s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    #cover { transition: transform .9s cubic-bezier(.77,0,.175,1), opacity .8s ease; }
+    #cover.closed { transform: translateY(-100%); opacity: 0; pointer-events: none; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body class="locked font-sans antialiased selection:bg-sage selection:text-white">
+  <div id="cover" class="pattern fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-cream px-5 py-8">
+    <div class="arch w-full max-w-md border border-sage/20 bg-white/90 px-7 py-12 text-center shadow-2xl">
+      <div class="mx-auto mb-5 h-px w-14 bg-sage/40"></div>
+      <p class="mb-3 text-xs font-medium uppercase tracking-[.28em] text-sage-dark">The Wedding of</p>
+      <h1 class="mb-2 font-script text-5xl leading-tight text-sage-deep sm:text-6xl">Virqotin &amp; Imam</h1>
+      <p class="mb-8 font-serif text-xl tracking-widest text-sage-dark">10 . 01 . 2027</p>
+      <div class="mb-8 rounded-2xl border border-sage/20 bg-sage-soft/80 px-5 py-4">
+        <p class="mb-1 text-[11px] uppercase tracking-[.2em] text-sage-dark">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+        <p id="guest-name" class="font-serif text-2xl font-semibold text-sage-deep">Tamu Undangan</p>
+        <p class="mt-1 text-[11px] text-sage-dark/80">Mohon maaf apabila ada kesalahan penulisan nama/gelar</p>
+      </div>
+      <button id="open-invitation" class="rounded-full bg-sage-dark px-8 py-3.5 text-sm font-medium tracking-wide text-white shadow-lg transition hover:bg-sage-deep" type="button">Buka Undangan</button>
+    </div>
+  </div>
+
+  <main>
+    <section class="pattern flex min-h-screen items-center justify-center px-5 py-20 text-center">
+      <div class="max-w-2xl">
+        <p class="mb-6 text-xs font-medium uppercase tracking-[.35em] text-sage-dark">Akad Nikah</p>
+        <div class="mx-auto mb-8 h-px w-16 bg-sage/40"></div>
+        <h2 class="mb-4 font-script text-6xl leading-tight text-sage-deep sm:text-7xl">Virqotin &amp; Imam</h2>
+        <p class="mb-10 font-serif text-2xl tracking-wider text-sage-dark">Ahad, 10 Januari 2027</p>
+        <a class="text-xs uppercase tracking-[.25em] text-sage hover:text-sage-deep" href="#ayat">Scroll ke bawah ↓</a>
+      </div>
+    </section>
+
+    <section id="ayat" class="bg-sage-dark px-5 py-20 text-center text-white">
+      <div class="reveal mx-auto max-w-3xl">
+        <p class="mb-6 font-arabic text-3xl text-cream">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+        <div class="mx-auto mb-8 h-px w-16 bg-white/30"></div>
+        <p dir="rtl" class="mb-8 font-arabic text-3xl leading-[2.2] text-cream sm:text-4xl">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ</p>
+        <p class="mx-auto mb-4 max-w-2xl font-serif text-lg italic leading-relaxed text-cream/90">“Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.”</p>
+        <p class="text-xs font-medium uppercase tracking-[.25em] text-sage-light">(QS. Ar-Rum : 21)</p>
+      </div>
+    </section>
+
+    <section class="pattern px-5 py-24">
+      <div class="mx-auto max-w-4xl">
+        <div class="reveal mb-16 text-center">
+          <p class="mb-4 text-xs font-medium uppercase tracking-[.25em] text-sage-dark">Assalamu'alaikum Wr. Wb.</p>
+          <p class="mx-auto max-w-xl text-sm leading-relaxed text-sage-dark">Dengan memohon Rahmat dan Ridho Allah SWT, kami akan melangsungkan akad nikah.</p>
+        </div>
+        <div class="grid items-center gap-12 text-center md:grid-cols-[1fr_auto_1fr] md:gap-8">
+          <div class="reveal">
+            <h3 class="mb-2 font-script text-5xl text-sage-deep">Virqotin Najiyah</h3>
+            <p class="mb-3 text-xs font-medium uppercase tracking-[.2em] text-sage">Mempelai Wanita</p>
+            <p class="text-sm leading-relaxed text-sage-dark">Putri tercinta dari<br /><span class="font-medium text-sage-deep">Bapak Mustafid &amp; Ibu Husnul</span></p>
+          </div>
+          <span class="reveal font-script text-6xl text-sage">&amp;</span>
+          <div class="reveal">
+            <h3 class="mb-2 font-script text-5xl text-sage-deep">Imam Muslim</h3>
+            <p class="mb-3 text-xs font-medium uppercase tracking-[.2em] text-sage">Mempelai Pria</p>
+            <p class="text-sm leading-relaxed text-sage-dark">Putra tercinta dari<br /><span class="font-medium text-sage-deep">Bapak Rusman &amp; Almarhumah Ibu Suparti</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-y border-sage/20 bg-sage-soft px-5 py-20 text-center">
+      <div class="reveal mx-auto max-w-3xl">
+        <p class="mb-2 text-xs font-medium uppercase tracking-[.25em] text-sage-dark">Menuju Hari Bahagia</p>
+        <h3 class="mb-10 font-serif text-4xl font-semibold text-sage-deep">Hitung Mundur Acara</h3>
+        <div class="mx-auto grid max-w-xl grid-cols-4 gap-3 sm:gap-6">
+          <div class="rounded-2xl border border-sage/20 bg-white px-2 py-5"><span id="days" class="block font-serif text-3xl font-bold sm:text-5xl">00</span><span class="text-xs uppercase tracking-widest text-sage">Hari</span></div>
+          <div class="rounded-2xl border border-sage/20 bg-white px-2 py-5"><span id="hours" class="block font-serif text-3xl font-bold sm:text-5xl">00</span><span class="text-xs uppercase tracking-widest text-sage">Jam</span></div>
+          <div class="rounded-2xl border border-sage/20 bg-white px-2 py-5"><span id="minutes" class="block font-serif text-3xl font-bold sm:text-5xl">00</span><span class="text-xs uppercase tracking-widest text-sage">Menit</span></div>
+          <div class="rounded-2xl border border-sage/20 bg-white px-2 py-5"><span id="seconds" class="block font-serif text-3xl font-bold sm:text-5xl">00</span><span class="text-xs uppercase tracking-widest text-sage">Detik</span></div>
+        </div>
+        <p id="countdown-status" class="mt-6 hidden text-sm italic text-sage-dark"></p>
+      </div>
+    </section>
+
+    <section class="pattern px-5 py-24">
+      <div class="reveal mx-auto max-w-3xl">
+        <div class="mb-12 text-center">
+          <p class="mb-2 text-xs font-medium uppercase tracking-[.25em] text-sage-dark">Waktu &amp; Tempat</p>
+          <h3 class="font-serif text-4xl font-semibold text-sage-deep">Rangkaian Acara</h3>
+        </div>
+        <div class="relative overflow-hidden rounded-3xl border border-sage/25 bg-white p-8 text-center shadow-xl sm:p-12">
+          <div class="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-sage-light via-sage-dark to-sage-light"></div>
+          <h4 class="mb-6 font-serif text-4xl font-semibold text-sage-deep">Akad Nikah</h4>
+          <div class="mb-8 space-y-4 text-sage-dark">
+            <p class="font-medium text-sage-deep">Ahad, 10 Januari 2027</p>
+            <p>Pukul 09.00 WIB</p>
+            <p class="mx-auto max-w-md text-sm leading-relaxed">Dusun Sumberjo RT 8 RW 4, Desa Jabung,<br />Kecamatan Talun, Kabupaten Blitar</p>
+          </div>
+          <div class="flex flex-col justify-center gap-3.5 sm:flex-row">
+            <a href="https://maps.app.goo.gl/F6637XPZUwDetUxU7" target="_blank" rel="noopener noreferrer" class="rounded-full bg-sage-dark px-6 py-3 text-sm font-medium text-white transition hover:bg-sage-deep">Lihat Lokasi di Google Maps</a>
+            <button id="save-calendar" type="button" class="rounded-full border border-sage/40 bg-white px-6 py-3 text-sm font-medium text-sage-dark transition hover:bg-sage-soft">Simpan ke Kalender</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="musik" class="border-t border-sage/15 bg-sage-soft px-5 py-20">
+      <div class="reveal mx-auto max-w-xl text-center">
+        <p class="mb-2 text-xs font-medium uppercase tracking-[.25em] text-sage-dark">Lagu Pengiring</p>
+        <h3 class="mb-3 font-serif text-4xl font-semibold text-sage-deep">Rapsodi — JKT48</h3>
+        <p class="mb-7 text-sm text-sage-dark">Tekan tombol putar pada pemutar untuk mendengarkan lagu.</p>
+        <div class="overflow-hidden rounded-2xl border border-sage/20 bg-white p-2 shadow-lg">
+          <iframe
+            class="aspect-video w-full rounded-xl"
+            src="https://www.youtube-nocookie.com/embed/tP5E6Q7vS2M?playsinline=1"
+            title="Rapsodi — JKT48"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <a class="mt-4 inline-block text-sm font-medium text-sage-dark underline underline-offset-4 hover:text-sage-deep" href="https://www.youtube.com/watch?v=tP5E6Q7vS2M" target="_blank" rel="noopener noreferrer">Buka Rapsodi di YouTube</a>
+      </div>
+    </section>
+
+    <section id="rsvp" class="pattern border-t border-sage/15 px-5 py-24">
+      <div class="mx-auto max-w-3xl">
+        <div class="reveal mb-12 text-center">
+          <p class="mb-2 text-xs font-medium uppercase tracking-[.25em] text-sage-dark">Konfirmasi &amp; Doa Restu</p>
+          <h3 class="mb-3 font-serif text-4xl font-semibold text-sage-deep">RSVP &amp; Ucapan</h3>
+          <p class="mx-auto max-w-md text-sm text-sage-dark">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+        </div>
+        <div class="reveal mb-10 rounded-3xl border border-sage/20 bg-white p-6 shadow-lg sm:p-8">
+          <form id="rsvp-form" class="space-y-4">
+            <div><label for="sender-name" class="mb-1.5 block text-xs font-medium uppercase tracking-wider text-sage-dark">Nama Lengkap</label><input id="sender-name" required type="text" placeholder="Masukkan nama Anda" class="w-full rounded-xl border border-sage/30 bg-cream/60 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-sage" /></div>
+            <div><label for="attendance" class="mb-1.5 block text-xs font-medium uppercase tracking-wider text-sage-dark">Konfirmasi Kehadiran</label><select id="attendance" class="w-full rounded-xl border border-sage/30 bg-cream/60 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-sage"><option value="Hadir">InsyaAllah Hadir</option><option value="Berhalangan">Maaf, Berhalangan Hadir</option></select></div>
+            <div><label for="wish-message" class="mb-1.5 block text-xs font-medium uppercase tracking-wider text-sage-dark">Ucapan &amp; Doa</label><textarea id="wish-message" required rows="3" placeholder="Tuliskan doa dan ucapan terbaik untuk Virqotin & Imam..." class="w-full rounded-xl border border-sage/30 bg-cream/60 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-sage"></textarea></div>
+            <button type="submit" class="w-full rounded-full bg-sage-dark py-3.5 text-sm font-medium tracking-wide text-white transition hover:bg-sage-deep">Kirim Ucapan &amp; Konfirmasi</button>
+          </form>
+          <p id="form-toast" role="status" class="mt-4 hidden rounded-xl border border-sage/30 bg-sage-soft px-4 py-3 text-center text-sm font-medium text-sage-deep">Terima kasih! Ucapan Anda telah disimpan di perangkat ini.</p>
+        </div>
+        <div class="reveal">
+          <div class="mb-4 flex items-center justify-between px-1"><h4 class="font-serif text-2xl font-semibold text-sage-deep">Daftar Ucapan</h4><span id="wishes-count" class="rounded-full bg-sage-soft px-3 py-1 text-xs font-medium text-sage-dark"></span></div>
+          <div id="wishes-list" class="max-h-[420px] space-y-3.5 overflow-y-auto pr-1"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="relative overflow-hidden bg-sage-deep px-5 py-20 text-center text-white">
+    <div class="reveal mx-auto max-w-xl">
+      <p class="mb-6 text-sm leading-relaxed text-cream/90">Atas kehadiran dan doa restu Bapak/Ibu/Saudara/i, kami mengucapkan terima kasih yang sebesar-besarnya. Semoga Allah SWT membalas segala kebaikan Anda.</p>
+      <p class="mb-3 text-xs uppercase tracking-[.25em] text-sage-light">Kami yang berbahagia</p>
+      <h3 class="mb-6 font-script text-6xl">Virqotin &amp; Imam</h3>
+      <div class="mx-auto mb-6 h-px w-14 bg-white/25"></div>
+      <p class="text-xs tracking-wider text-cream/60">Wassalamu'alaikum Warahmatullahi Wabarakatuh</p>
+    </div>
+  </footer>
+
+  <script>
+    const guestName = new URLSearchParams(location.search).get('to')?.trim();
+    if (guestName) {
+      document.getElementById('guest-name').textContent = guestName;
+      document.getElementById('sender-name').value = guestName;
+    }
+
+    document.getElementById('open-invitation').addEventListener('click', () => {
+      document.getElementById('cover').classList.add('closed');
+      document.body.classList.remove('locked');
+    });
+
+    const targetDate = new Date('2027-01-10T09:00:00+07:00').getTime();
+    function updateCountdown() {
+      const distance = targetDate - Date.now();
+      if (distance <= 0) {
+        ['days', 'hours', 'minutes', 'seconds'].forEach((id) => document.getElementById(id).textContent = '00');
+        const status = document.getElementById('countdown-status');
+        status.textContent = 'Alhamdulillah, hari bahagia telah tiba!';
+        status.classList.remove('hidden');
+        return;
+      }
+      const values = [
+        Math.floor(distance / 86400000),
+        Math.floor(distance % 86400000 / 3600000),
+        Math.floor(distance % 3600000 / 60000),
+        Math.floor(distance % 60000 / 1000)
+      ];
+      ['days', 'hours', 'minutes', 'seconds'].forEach((id, index) => {
+        document.getElementById(id).textContent = String(values[index]).padStart(2, '0');
+      });
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    document.getElementById('save-calendar').addEventListener('click', () => {
+      const event = [
+        'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Undangan Virqotin & Imam//ID',
+        'BEGIN:VEVENT', 'DTSTART:20270110T020000Z', 'DTEND:20270110T050000Z',
+        'SUMMARY:Akad Nikah Virqotin & Imam',
+        'DESCRIPTION:Mohon doa restu pada acara Akad Nikah Virqotin & Imam.',
+        'LOCATION:Dusun Sumberjo RT 8 RW 4, Desa Jabung, Kecamatan Talun, Kabupaten Blitar',
+        'END:VEVENT', 'END:VCALENDAR'
+      ].join('\r\n');
+      const url = URL.createObjectURL(new Blob([event], { type: 'text/calendar;charset=utf-8' }));
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'Akad-Nikah-Virqotin-Imam.ics';
+      link.click();
+      URL.revokeObjectURL(url);
+    });
+
+    const storageKey = 'virqotin_imam_wishes_v1';
+    const initialWishes = [
+      { name: 'Keluarga Besar Bpk. Ahmad', status: 'Hadir', message: 'Barakallahu lakuma wa baraka alaikuma wa jamaa bainakuma fii khair. Selamat menempuh hidup baru Virqotin & Imam!', time: 'Baru saja' },
+      { name: 'Siti Rahma', status: 'Hadir', message: 'Semoga menjadi keluarga yang sakinah, mawaddah, warahmah. Lancar sampai hari H ya!', time: '1 jam yang lalu' }
+    ];
+    function readWishes() {
+      try {
+        const saved = localStorage.getItem(storageKey);
+        const wishes = saved ? JSON.parse(saved) : initialWishes;
+        return Array.isArray(wishes) ? wishes.filter((wish) => wish && typeof wish.name === 'string' && typeof wish.message === 'string') : initialWishes;
+      } catch (error) {
+        return initialWishes;
+      }
+    }
+    function renderWishes() {
+      const wishes = readWishes();
+      document.getElementById('wishes-count').textContent = `${wishes.length} Ucapan`;
+      const list = document.getElementById('wishes-list');
+      list.replaceChildren(...wishes.map((wish) => {
+        const card = document.createElement('article');
+        card.className = 'rounded-2xl border border-sage/15 bg-white p-5 shadow-sm';
+        const heading = document.createElement('div');
+        heading.className = 'mb-2 flex flex-wrap items-center justify-between gap-2';
+        const name = document.createElement('span');
+        name.className = 'text-sm font-semibold text-sage-deep';
+        name.textContent = wish.name;
+        const status = document.createElement('span');
+        status.className = 'rounded-full border border-sage/30 bg-sage-soft px-2.5 py-0.5 text-[11px] font-medium text-sage-dark';
+        status.textContent = wish.status === 'Hadir' ? 'Hadir' : 'Berhalangan';
+        const message = document.createElement('p');
+        message.className = 'mb-2 text-sm leading-relaxed text-sage-dark';
+        message.textContent = wish.message;
+        const time = document.createElement('span');
+        time.className = 'text-[11px] text-sage/80';
+        time.textContent = wish.time || 'Baru saja';
+        heading.append(name, status);
+        card.append(heading, message, time);
+        return card;
+      }));
+    }
+    renderWishes();
+
+    document.getElementById('rsvp-form').addEventListener('submit', (event) => {
+      event.preventDefault();
+      const name = document.getElementById('sender-name').value.trim();
+      const status = document.getElementById('attendance').value;
+      const message = document.getElementById('wish-message').value.trim();
+      if (!name || !message) return;
+      const wishes = readWishes();
+      wishes.unshift({ name, status, message, time: new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }) });
+      try {
+        localStorage.setItem(storageKey, JSON.stringify(wishes));
+      } catch (error) {
+        document.getElementById('form-toast').textContent = 'Penyimpanan ucapan tidak tersedia di browser ini.';
+      }
+      renderWishes();
+      event.currentTarget.reset();
+      const toast = document.getElementById('form-toast');
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 4000);
+    });
+
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((element) => revealObserver.observe(element));
+  </script>
+</body>
+</html>
